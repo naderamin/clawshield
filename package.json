@@ -1,0 +1,14 @@
+{
+  "name": "clawshield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "ClawShield: prompt-injection firewall + wallet air-gap policy layer for OpenClaw agents.",
+  "scripts": {
+    "scan": "node src/scan.js",
+    "demo": "node src/demo.js",
+    "attest:sui": "node sui/attest.js"
+  },
+  "dependencies": {}
+}
